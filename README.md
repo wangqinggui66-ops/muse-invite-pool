@@ -1,13 +1,16 @@
 # Muse 邀请码免费分享
 
-邀请码：**BSI5EU**
+邀请码（任选一个）：
+
+- **BSI5EU**
+- **8MCQFE**
 
 加入链接：https://muse.ai/join
 
 新用户加入 Muse 后，请在 48 小时内兑换邀请码，双方各得 10 亿 Muse 词元（奖励以 Muse 邀请页显示为准）：
 
-- 手机 App：设置 → Redeem referral code，输入 BSI5EU 并确认
-- 网页版：Settings → General → Usage → Redeem invite code，输入 BSI5EU 并确认
+- 手机 App：设置 → Redeem referral code，输入邀请码并确认
+- 网页版：Settings → General → Usage → Redeem invite code，输入邀请码并确认
 
 只打开加入链接不算兑换，必须在设置里手动输入邀请码并确认。一个账号只能兑换一次，超过 48 小时兑换入口会消失。
 
